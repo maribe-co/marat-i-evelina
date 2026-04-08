@@ -1,0 +1,290 @@
+:root{
+  --bg:#f3f3f3;
+  --text:#202020;
+  --muted:#5c5c5c;
+  --ink:#141414;
+  --card:#ffffff;
+  --btn:#111111;
+  --btnText:#ffffff;
+  --btn2:#2a2a2a;
+  --line:rgba(0,0,0,.22);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:"Cormorant Garamond", serif;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+.topbar{
+  position:sticky;
+  top:0;
+  z-index:10;
+  background:var(--bg);
+}
+.topbar__inner{
+  max-width:420px;
+  margin:0 auto;
+  padding:18px 18px 12px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.monogram{
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  letter-spacing:.02em;
+  line-height:1;
+  color:#1e1e1e;
+  user-select:none;
+}
+.monogram__e,
+.monogram__k{
+  font-size:46px;
+  font-weight:300;
+}
+.monogram__amp{
+  position:relative;
+  top:2px;
+  font-size:24px;
+  font-weight:300;
+  opacity:.9;
+}
+
+.ticker{
+  background:var(--bg);
+}
+.ticker__viewport{
+  max-width:420px;
+  margin:0 auto;
+  overflow:hidden;
+  border-top:1px solid #000;
+  border-bottom:1px solid #000;
+}
+.ticker__track{
+  display:flex;
+  width:max-content;
+  padding:10px 0;
+  animation:ticker 14s linear infinite;
+}
+.ticker__group{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding-right:10px;
+}
+.ticker__track--reverse{animation-direction:reverse}
+.ticker__item{
+  font-family:system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  font-size:11px;
+  letter-spacing:.26em;
+  text-transform:uppercase;
+  white-space:nowrap;
+}
+.ticker__sep{
+  font-size:12px;
+  line-height:1;
+  opacity:.85;
+}
+@keyframes ticker{
+  from{transform:translateX(0)}
+  to{transform:translateX(-50%)}
+}
+
+.page{
+  max-width:420px;
+  margin:0 auto;
+  background:var(--bg);
+}
+
+.hero__photo{
+  height:360px;
+  background-image:url("./pic/IMG_3637.jpeg");
+  background-size:cover;
+  background-position:center 40%;
+}
+
+.section{
+  padding:26px 18px;
+}
+
+.script-title{
+  margin:0 0 14px;
+  text-align:center;
+  font-family:"Great Vibes", cursive;
+  font-size:34px;
+  line-height:1.05;
+  font-weight:400;
+  color:var(--ink);
+}
+
+.serif-title{
+  margin:0 0 12px;
+  text-align:center;
+  font-size:28px;
+  line-height:1.05;
+  font-weight:500;
+  color:var(--ink);
+}
+
+.body{
+  margin:0 auto 18px;
+  max-width:320px;
+  text-align:center;
+  font-size:16px;
+  line-height:1.35;
+  color:var(--muted);
+}
+.body--small{font-size:15px}
+
+.timegrid{
+  margin:10px auto 0;
+  max-width:360px;
+  display:grid;
+  grid-template-columns:repeat(4, 1fr);
+  gap:14px;
+  align-items:end;
+}
+.timegrid__cell{
+  position:relative;
+  padding:2px 0 0;
+}
+.timegrid__cell:not(:last-child)::after{
+  content:"";
+  position:absolute;
+  right:-7px;
+  top:6px;
+  bottom:6px;
+  width:1px;
+  background:var(--line);
+}
+.timegrid__num{
+  text-align:center;
+  font-size:30px;
+  font-weight:500;
+  color:var(--ink);
+}
+.timegrid__label{
+  text-align:center;
+  font-size:13px;
+  color:var(--muted);
+  margin-top:2px;
+}
+
+.invite-photo{
+  height:140px;
+  max-width:360px;
+  margin:0 auto;
+  border-radius:0;
+  background-image:url("https://yandex-images.clstorage.net/cw9Bd6435/b64c4eRap5/kT0kABXyxt0MvVFnq0knS5HBJ_CpJraM84KsZa2HCDB69TNox24VPDSgeq51rKZHI1jV7IhKukyXJwkWYkexLNBlYFdUrIHdCakabedTK1uEjTqzvGSviPTboDfL7n1AWZxLDboca0YsoCKvcrW6VmU2uq_dG_U5kCx1OGEDwUmNCwQJMcWS1xCKBXKFUyBHh6ME_61Yntj7s8VhzdRrTmyNUg6pLmhMN4Abs3-69WJKL67d8x7nE7kNXytdGtRfki8GNjTXuP0yqxJ_k14uSqGaLu2XYpnczIX8Ref5e25NoE4lgApFeCWCGaV6pfB8fCKk3N0W7DGECGI6QwDSepcRJwci5Zn6BLwod4NXFmqkrAzHuXiUysCN6ULW2G1iT6xBPJYTU0E4izSyT7_dUGMOqenZCsE1kT9YB2gYzFKfEBUVNtC5wAOANki4RQ5DvZgY9KdcsPjgpN1T8_ZrdVmHfBugNFVAGpEjg3mmw3FEAb_m7D3LE7skRSNILMFitzofGyv1ucQkrzFuoUA0X4i6C_G1aKfDzKTccvPleUB5jE4xuBBxfCKJKrxtvfZDRh2q5ccL8hyQAXQfYBP1f48oFBYo0KvEAKsoSJNLO0ujoDD2vliPxN6ExXbRy2xScqdXGasdZmAApg6xbb3_S1Y4qOv1MtAfvw5APGAB_F2sFxo0HvKyyDmFE3uefypnqogq_r9drNnOisRt5cZ-bXK1UDqEAmR-I7QCvG2C9l56O6jczAbyOa8iazpMBNJBhQQCLA7UmtIMlzN0p3UNf6-AP-ysbrbb4pLHZuHleFdYilA5hzpYZjCyKqdwvfNQQjysyNMRyzemLWAgSS72UrIlOTcW64PRDJsLTaNwF2uxoQP4jWGP9faPy033xn5ucrFgC78OQ0I2pRabYJfTdUAkkejJCtECggNwJW8_3XCCKBgoIeSu1hKkB2iScxB5oqIM8pNjlMDpq9le9fw");
+  background-size:cover;
+  background-position:center;
+}
+
+.palette{
+  margin:14px auto 14px;
+  display:flex;
+  justify-content:center;
+  gap:14px;
+}
+.swatch{
+  width:46px;
+  height:46px;
+  border-radius:999px;
+  border:1px solid rgba(0,0,0,.12);
+}
+.swatch--1{background:#e3e3e6}
+.swatch--2{background:#c0c0ba}
+.swatch--3{background:#8C8176}
+.swatch--4{background:#5B4633}
+.swatch--5{background:#1E160F}
+
+
+
+
+
+.btn{
+  display:block;
+  width:220px;
+  margin:0 auto;
+  padding:12px 16px;
+  background:var(--btn);
+  color:var(--btnText);
+  text-decoration:none;
+  text-align:center;
+  border-radius:2px;
+  font-family:system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  font-size:13px;
+  letter-spacing:.06em;
+}
+.btn--secondary{background:#1b1b1b}
+.btn:active{transform:translateY(1px)}
+
+.final{
+  position:relative;
+  height:340px;
+  overflow:hidden;
+}
+.final__photo{
+  position:absolute;
+  inset:0;
+  background-image:url("./pic/IMG_3639.jpeg");
+  background-size:cover;
+  background-position:center 40%;
+  filter:grayscale(100%);
+}
+.final__names{
+  position:absolute;
+  right:15px;
+  top:30px;
+  text-align:center;
+  font-family:"Great Vibes", cursive;
+  font-size:34px;
+  color:#1a1a1a;
+}
+
+@media (min-width:460px){
+  .page,.topbar__inner,.ticker__viewport{max-width:460px}
+}
+
+@media (min-width:900px){
+  .page,.topbar__inner,.ticker__viewport{max-width:760px}
+
+  .topbar__inner{padding:24px 24px 16px}
+
+  .monogram__e,
+  .monogram__k{font-size:56px}
+  .monogram__amp{font-size:28px; top:3px}
+
+  .hero__photo{height:520px}
+  .section{padding:40px 24px}
+
+  .script-title{font-size:44px; margin-bottom:18px}
+  .serif-title{font-size:34px; margin-bottom:16px}
+  .body{max-width:520px; font-size:18px}
+  .body--small{font-size:17px}
+
+  .timegrid{max-width:560px; gap:22px}
+  .timegrid__num{font-size:40px}
+  .timegrid__label{font-size:14px}
+
+  .invite-photo{max-width:560px; height:210px}
+
+  .palette{gap:18px}
+  .swatch{width:54px; height:54px}
+
+  .btn{width:260px; padding:14px 18px; font-size:14px}
+
+  .final{height:520px}
+  .final__names{font-size:46px; bottom:24px}
+}
+
